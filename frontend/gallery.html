@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Gallery - SmartVoyage India</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="gallery">
+  <header class="page-header">
+    <div class="brand">SmartVoyage India</div>
+    <nav class="top-nav">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="page-shell gallery-shell">
+    <section class="section-intro">
+      <h2>Memory Gallery</h2>
+      <p>Upload your travel snapshots and enjoy a vibrant gallery experience.</p>
+    </section>
+
+    <section class="form-panel">
+      <form id="galleryForm" class="form-grid">
+        <label>
+          Photo Title
+          <input type="text" name="title" placeholder="E.g. Sunset on the beach" required />
+        </label>
+        <label>
+          Image URL
+          <input type="url" name="imageUrl" placeholder="Enter image URL" required />
+        </label>
+        <button type="submit" class="btn btn-primary">Upload Memory</button>
+      </form>
+    </section>
+
+    <section id="galleryGrid" class="gallery-grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

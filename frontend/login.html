@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - SmartVoyage India</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="login">
+  <header class="page-header">
+    <div class="brand">SmartVoyage India</div>
+    <nav class="top-nav">
+      <a href="index.html">Home</a>
+      <a href="login.html" class="active">Login</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="form-panel">
+      <h2>Traveler Login</h2>
+      <p>Enter your details and begin your smart travel journey.</p>
+      <form id="loginForm" class="form-grid">
+        <label>
+          Full Name
+          <input type="text" name="fullName" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Phone
+          <input type="tel" name="phone" required />
+        </label>
+        <label>
+          Aadhaar ID
+          <input type="text" name="aadhaar" maxlength="12" required />
+        </label>
+        <label>
+          Date of Birth
+          <input type="date" name="dob" required />
+        </label>
+        <label>
+          Location
+          <input type="text" name="location" required />
+        </label>
+        <label class="file-upload">
+          Upload Photo
+          <input type="file" name="photo" accept="image/*" />
+        </label>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+      <div id="loginMessage" class="info-box"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

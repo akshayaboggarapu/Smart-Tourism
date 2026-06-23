@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plan Trip - SmartVoyage India</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="plan">
+  <header class="page-header">
+    <div class="brand">SmartVoyage India</div>
+    <nav class="top-nav">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="page-shell plan-shell">
+    <section class="section-intro">
+      <h2>Plan Your Trip</h2>
+      <p>Configure your destination, budget, travel mode, and interests to receive a smart itinerary.</p>
+    </section>
+
+    <section class="form-panel">
+      <form id="planForm" class="form-grid">
+        <label>
+          Source
+          <input type="text" name="source" placeholder="Your departure city" required />
+        </label>
+        <label>
+          Destination
+          <input type="text" name="destination" placeholder="Where do you want to go?" required />
+        </label>
+        <label>
+          Budget
+          <select name="budget" required>
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </label>
+        <label>
+          Travel Mode
+          <select name="travelMode" required>
+            <option value="Train">Train</option>
+            <option value="Flight">Flight</option>
+            <option value="Car">Car</option>
+            <option value="Bus">Bus</option>
+          </select>
+        </label>
+        <label>
+          Start Date
+          <input type="date" name="startDate" required />
+        </label>
+        <label>
+          End Date
+          <input type="date" name="endDate" required />
+        </label>
+        <label>
+          Interests
+          <select name="interests" required>
+            <option value="Beaches">Beaches</option>
+            <option value="Temples">Temples</option>
+            <option value="Hill Stations">Hill Stations</option>
+            <option value="Heritage">Heritage</option>
+            <option value="Adventure">Adventure</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary">Generate Plan</button>
+      </form>
+    </section>
+
+    <section id="planResult" class="plan-result hidden"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

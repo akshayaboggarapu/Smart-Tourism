@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore - SmartVoyage India</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="explore">
+  <header class="page-header">
+    <div class="brand">SmartVoyage India</div>
+    <nav class="top-nav">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="page-shell explore-shell">
+    <section class="section-intro">
+      <h2>Explore India</h2>
+      <p>Choose a category and discover top destinations with immersive VR previews.</p>
+    </section>
+
+    <section class="category-nav">
+      <button class="category-btn active" data-category="All">All</button>
+      <button class="category-btn" data-category="Beaches">Beaches</button>
+      <button class="category-btn" data-category="Temples">Temples</button>
+      <button class="category-btn" data-category="Hill Stations">Hill Stations</button>
+      <button class="category-btn" data-category="Heritage">Heritage</button>
+      <button class="category-btn" data-category="Adventure">Adventure</button>
+    </section>
+
+    <section id="placesGrid" class="places-grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
